@@ -1,0 +1,7 @@
+# Model weights (huge, downloaded by scripts/download.ps1)
+models/
+*.gguf
+*.incomplete
+.cache/
+*.log
+System Volume Information/

@@ -1,0 +1,9 @@
+# tier|repo|include-pattern|name|use|GB
+laptop|mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF|*Q4_K_M.gguf|qwen3.5-4b-abl|Any laptop, 8 GB RAM|2.5
+laptop|mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF|*Q4_K_M.gguf|qwen3.5-9b-abl|Best small all-rounder, 8-12 GB|5.2
+laptop|culturerevolt/gemma-4-12b-heretic-abliterated-GGUF|*Q4_K_M.gguf|gemma4-12b-heretic|Small creative writer, 12 GB|6.9
+desktop|huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF|*UD-Q4_K_XL.gguf|qwen3.8-27b-abl|#1 downloaded abliterated model; coding/reasoning, 24 GB GPU|16.2
+desktop|llmfan46/gemma-4-31B-it-uncensored-heretic-v1-GGUF|*Q4_K_M.gguf|gemma4-31b-heretic|Best prose/roleplay, 24 GB GPU|17.4
+desktop|SC117/Qwen4-35B-A3B-abliterated-UD-GGUF|UD-IQ4_XS/*|qwen4-35b-a3b-abl|Newest Qwen, tops local leaderboards; fast MoE, 32 GB+ RAM/VRAM|29.8
+workstation|mradermacher/Qwen3.5-122B-A10B-heretic-v2-GGUF|*IQ4_XS.gguf|qwen3.5-122b-heretic|Big brain, 64-96 GB RAM / Mac Studio|61.5
+workstation|mradermacher/gpt-oss-120b-abliterated-i1-GGUF|*MXFP4_MOE.gguf|gpt-oss-120b-abl|OpenAI open model, fast MoE, 64-96 GB|59.0
