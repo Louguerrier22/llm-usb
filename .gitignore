@@ -1,6 +1,9 @@
 # Model weights (huge, downloaded by scripts/download.ps1)
 models/
 *.gguf
+*.safetensors
+*.onnx
+*.bin
 *.incomplete
 .cache/
 *.log

@@ -21,10 +21,15 @@ $root = Split-Path $PSScriptRoot -Parent
 $defaults = @{
   '3070ti' = @{ Model = 'qwen4-35b-a3b-abl';    Ctx = 32768; Split = 'layer' }
   '3080ti' = @{ Model = 'qwen3.5-122b-heretic'; Ctx = 16384; Split = 'layer' }
-  'single' = @{ Model = 'qwen3.5-9b-abl';       Ctx = 16384; Split = 'none'  }
+  'single' = @{ Model = 'qwopus3.5-9b-v2';      Ctx = 16384; Split = 'none'  }
 }
 
-if (-not $Model) { $Model = $defaults[$Rig].Model }
+if (-not $Model) {
+  $Model = $defaults[$Rig].Model
+  if ($Rig -eq 'single' -and -not (Test-Path (Join-Path $root "models\$Model")) -and (Test-Path (Join-Path $root 'models\qwen3.5-9b-abl'))) {
+    $Model = 'qwen3.5-9b-abl'
+  }
+}
 if ($Ctx -le 0)  { $Ctx   = $defaults[$Rig].Ctx }
 
 $modelDir = Join-Path $root "models\$Model"

@@ -1,18 +1,26 @@
 # tier|repo|include-pattern|name|use|GB
 single-gpu|mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF|*Q4_K_M.gguf|qwen3.5-4b-abl|Ultra-light fallback, 8 GB RAM/VRAM|2.5
-single-gpu|mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF|*Q4_K_M.gguf|qwen3.5-9b-abl|Fast daily all-rounder, 1x 3070 Ti / 3080 Ti|5.2
+single-gpu|Jackrong/Qwen3.5-9B-Claude-4.6-Opus-Reasoning-Distilled-v2-GGUF|Qwen3.5-9B.Q4_K_M.gguf,mmproj-BF16.gguf|qwopus3.5-9b-v2|Opus-distilled 9B + vision (+4.8% HE), 1x 3070 Ti / 3080 Ti|6.1
 single-gpu|culturerevolt/gemma-4-12b-heretic-abliterated-GGUF|*Q4_K_M.gguf|gemma4-12b-heretic|Fast single-card writer, 1x 3070 Ti / 3080 Ti|6.9
 rig-3070ti|huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF|*UD-Q4_K_XL.gguf,mmproj-model-bf16.gguf|qwen3.8-27b-abl|Dense coding/reasoning + vision, 6x 3070 Ti (48 GB)|17.1
 rig-3070ti|llmfan46/gemma-4-31B-it-uncensored-heretic-v1-GGUF|*Q4_K_M.gguf,gemma-4-31B-it-mmproj-BF16.gguf|gemma4-31b-heretic|Best prose/roleplay + vision, 6x 3070 Ti (48 GB)|18.5
 rig-3070ti|SC117/Qwen4-35B-A3B-abliterated-UD-GGUF|UD-IQ4_XS/*,mmproj-BF16.gguf|qwen4-35b-a3b-abl|Fastest high-IQ coding MoE + vision, 6x 3070 Ti (48 GB)|30.6
 rig-3080ti|mradermacher/Qwen3.5-122B-A10B-heretic-v2-GGUF|*IQ4_XS.gguf|qwen3.5-122b-heretic|Flagship 122B brain, fits 100% in 6x 3080 Ti (72 GB)|61.5
-image|unsloth/FLUX.2-klein-9B-GGUF|flux-2-klein-9b-Q4_K_M.gguf|flux2-klein-9b|Photorealism & multi-ref image gen, 1x 3080 Ti (12 GB)|5.3
-image|unsloth/Qwen-Image-2.1-Turbo-GGUF|qwen-image-2.1-turbo-Q4_K_M.gguf|qwen-image-2.1-turbo|Posters, typography & image editing, 1x 3070 Ti / 3080 Ti|3.9
-image|unsloth/Z-Image-Turbo-GGUF|z-image-turbo-Q4_K_M.gguf|z-image-turbo|Fast Apache 2.0 image gen, 1x 3070 Ti (8 GB)|3.6
-video|QuantStack/Wan2.2-TI2V-5B-GGUF|Wan2.2-TI2V-5B-Q4_K_M.gguf|wan2.2-ti2v-5b|Text/image-to-video (Apache 2.0), 1x 3080 Ti (12 GB)|3.2
-voice|ggerganov/whisper.cpp|ggml-large-v3-turbo-q8_0.bin|whisper-large-v3-turbo|Fast multilingual speech-to-text (whisper.cpp)|0.8
+image|unsloth/Qwen-Image-2.1-Turbo-GGUF|qwen-image-2.1-turbo-Q4_K_M.gguf|qwen-image-2.1-turbo|Top Elo (~1045) 2K/RGBA image gen & editing, 1x 3070 Ti / 3080 Ti|3.9
+image|unsloth/FLUX.2-klein-9B-GGUF|flux-2-klein-9b-Q4_K_M.gguf|flux2-klein-9b|4-step photoreal & multi-ref image gen, 1x 3080 Ti (12 GB)|5.3
+image|unsloth/Z-Image-Turbo-GGUF|z-image-turbo-Q4_K_M.gguf|z-image-turbo|Fast Apache 2.0 image gen (8 steps), 1x 3070 Ti (8 GB)|3.6
+video|unsloth/LTX-2.3-GGUF|distilled-1.1/ltx-2.3-22b-distilled-1.1-Q3_K_M.gguf,vae/ltx-2.3-22b-distilled_video_vae.safetensors,vae/ltx-2.3-22b-distilled_audio_vae.safetensors,text_encoders/ltx-2.3-22b-distilled_embeddings_connectors.safetensors|ltx-2.3-22b-distilled|Synced stereo audio+video (8 steps) + VAEs/connector, 1x 3080 Ti (12 GB)|13.7
+encoders|unsloth/Qwen3-4B-GGUF|Qwen3-4B-Q4_K_M.gguf|enc-qwen3-4b|Offline text encoder for Z-Image-Turbo|2.3
+encoders|unsloth/Qwen3-8B-GGUF|Qwen3-8B-Q4_K_M.gguf|enc-qwen3-8b|Offline text encoder for FLUX.2 Klein 9B|4.7
+encoders|unsloth/Qwen3-VL-8B-Instruct-GGUF|Qwen3-VL-8B-Instruct-Q4_K_M.gguf|enc-qwen3-vl-8b|Offline text encoder for Qwen-Image 2.1 Turbo|4.7
+encoders|unsloth/gemma-3-12b-it-qat-GGUF|gemma-3-12b-it-qat-Q4_K_M.gguf|enc-gemma3-12b|Offline text encoder for LTX-2.3 22B (CPU-offloaded on 12 GB)|6.8
+encoders|Comfy-Org/flux2-dev|split_files/vae/flux2-vae.safetensors|vae-flux2|Offline VAE for FLUX.2 Klein 9B (do not mix with ae.safetensors)|0.3
+encoders|Comfy-Org/z_image_turbo|split_files/vae/ae.safetensors|vae-zimage|Offline VAE for Z-Image-Turbo|0.3
+encoders|Comfy-Org/Qwen-Image-2.1|vae/qwen_image_2.1_vae_bf16.safetensors|vae-qwen-image-2.1|Offline RGBA-capable VAE for Qwen-Image 2.1 Turbo|0.6
+voice|ggerganov/whisper.cpp|ggml-large-v3-turbo-q8_0.bin|whisper-large-v3-turbo|Fast multilingual speech-to-text (99 langs, whisper.cpp)|0.8
 voice|onnx-community/Kokoro-82M-v1.0-ONNX|onnx/model_quantized.onnx,voices/*,config.json,tokenizer.json,tokenizer_config.json|kokoro-82m-tts|Instant CPU/GPU preset text-to-speech (Apache 2.0)|0.2
-voice|Serveurperso/Qwen3-TTS-GGUF|qwen-talker-0.6b-base-Q8_0.gguf,qwen-talker-0.6b-customvoice-Q8_0.gguf|qwen3-tts-0.6b|Multilingual TTS & voice cloning (GGUF)|1.8
-utility|ggml-org/GLM-OCR-GGUF|*.gguf|glm-ocr|PDF, table & formula OCR to Markdown (llama.cpp)|1.3
-utility|Qwen/Qwen3-Embedding-4B-GGUF|Qwen3-Embedding-4B-Q4_K_M.gguf|qwen3-embedding-4b|Offline RAG & local code/doc search embeddings (32K)|2.3
-utility|Serveurperso/ACE-Step-1.5-GGUF|acestep-5Hz-lm-4B-Q5_K_M.gguf|ace-step-1.5|Music & vocal generation (MIT, <4 GB VRAM)|2.8
+voice|Serveurperso/Qwen3-TTS-GGUF|qwen-talker-0.6b-base-Q8_0.gguf,qwen-talker-0.6b-customvoice-Q8_0.gguf|qwen3-tts-0.6b|Multilingual TTS & 3s voice cloning (Apache 2.0, GGUF)|1.8
+utility|ggml-org/GLM-OCR-GGUF|*.gguf|glm-ocr|PDF, table & formula OCR to Markdown (94.62 OmniDocBench)|1.3
+utility|Qwen/Qwen3-Embedding-4B-GGUF|Qwen3-Embedding-4B-Q4_K_M.gguf|qwen3-embedding-4b|Offline RAG embeddings (32K context, llama.cpp)|2.3
+utility|mradermacher/Qwen3-Reranker-4B-GGUF|Qwen3-Reranker-4B.Q4_K_M.gguf|qwen3-reranker-4b|Offline RAG reranker (69.76 Eng v2, 81.20 Code, llama.cpp)|2.3
+utility|Serveurperso/ACE-Step-1.5-GGUF|acestep-5Hz-lm-4B-Q5_K_M.gguf|ace-step-1.5|Music & vocal generation (MIT, 50+ langs, <4 GB VRAM)|2.8
